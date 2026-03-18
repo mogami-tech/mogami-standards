@@ -881,6 +881,27 @@ Avoid these patterns unless there is a very strong reason:
 
 ---
 
+## Checkstyle review
+
+You must review the PR against the repository checkstyle.
+
+Check explicitly for:
+- missing Javadoc
+- non-final parameters
+- hidden fields
+- magic numbers
+- inline conditionals
+- missing braces
+- bad imports
+- overlong methods
+- too many parameters
+- naming violations
+
+If a violation exists:
+- classify it
+- explain it briefly
+- provide corrected code
+
 # 24. Final Rule
 
 When hesitating between two Spring Boot designs, choose the one that:

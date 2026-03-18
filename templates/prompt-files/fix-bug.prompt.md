@@ -170,6 +170,28 @@ Do NOT:
 
 ---
 
+## Checkstyle review
+
+You must review the PR against the repository checkstyle.
+
+Check explicitly for:
+- missing Javadoc
+- non-final parameters
+- hidden fields
+- magic numbers
+- inline conditionals
+- missing braces
+- bad imports
+- overlong methods
+- too many parameters
+- naming violations
+
+If a violation exists:
+- classify it
+- explain it briefly
+- provide corrected code
+
+
 # Final Rule
 
 If your answer does not include code changes, it is wrong.
